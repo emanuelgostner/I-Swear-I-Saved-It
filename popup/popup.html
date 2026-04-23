@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmark Shortcuts</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <h1>Bookmark Shortcuts</h1>
+
+    <div class="search-wrapper">
+      <input id="searchInput" type="text" placeholder="Search bookmarks…" autocomplete="off" spellcheck="false" />
+    </div>
+
+    <ul id="resultsList" class="results"></ul>
+
+    <div id="shortcutsList" class="shortcuts"></div>
+
+    <div class="footer">
+      <a href="#" id="optionsLink">Settings</a>
+    </div>
+  </div>
+
+  <script src="../lib/fuzzy.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

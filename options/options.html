@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmark Shortcuts – Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Bookmark Shortcuts</h1>
+    <p class="subtitle">
+      Assign keyboard shortcuts to your favourite bookmarks and folders.<br />
+      Chrome allows up to 10 shortcut slots — configure the key combos at
+      <a href="#" id="chromeShortcutsLink">chrome://extensions/shortcuts</a>.
+    </p>
+
+    <section id="shortcutsSection">
+      <h2>Configured Slots</h2>
+      <table id="shortcutsTable">
+        <thead>
+          <tr>
+            <th>Slot</th>
+            <th>Shortcut Key</th>
+            <th>Target</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="shortcutsBody"></tbody>
+      </table>
+    </section>
+
+    <section id="assignSection" class="assign-section">
+      <h2 id="assignTitle">Assign Slot</h2>
+      <div class="assign-form">
+        <label>
+          Slot number
+          <select id="slotSelect"></select>
+        </label>
+
+        <label>
+          Type
+          <select id="typeSelect">
+            <option value="bookmark">Bookmark (URL)</option>
+            <option value="folder">Bookmark Folder</option>
+          </select>
+        </label>
+
+        <label>
+          Pick bookmark
+          <div id="bookmarkTree" class="bookmark-tree"></div>
+        </label>
+
+        <div id="selectedInfo" class="selected-info" hidden>
+          <strong>Selected:</strong> <span id="selectedName"></span>
+        </div>
+
+        <div class="btn-row">
+          <button id="saveBtn" class="btn btn-primary" disabled>Save</button>
+          <button id="cancelBtn" class="btn">Cancel</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

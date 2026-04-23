@@ -1,0 +1,80 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark Shortcuts",
+  "version": "1.0.0",
+  "description": "Assign keyboard shortcuts to bookmarks and folders. Fuzzy-search all bookmarks with a quick-open overlay.",
+  "permissions": [
+    "bookmarks",
+    "tabs",
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "open-search-overlay": {
+      "suggested_key": {
+        "default": "Alt+B"
+      },
+      "description": "Open bookmark search overlay"
+    },
+    "trigger-shortcut-1": {
+      "suggested_key": {
+        "default": "Alt+1"
+      },
+      "description": "Bookmark shortcut slot 1"
+    },
+    "trigger-shortcut-2": {
+      "suggested_key": {
+        "default": "Alt+2"
+      },
+      "description": "Bookmark shortcut slot 2"
+    },
+    "trigger-shortcut-3": {
+      "suggested_key": {
+        "default": "Alt+3"
+      },
+      "description": "Bookmark shortcut slot 3"
+    },
+    "trigger-shortcut-4": {
+      "description": "Bookmark shortcut slot 4"
+    },
+    "trigger-shortcut-5": {
+      "description": "Bookmark shortcut slot 5"
+    },
+    "trigger-shortcut-6": {
+      "description": "Bookmark shortcut slot 6"
+    },
+    "trigger-shortcut-7": {
+      "description": "Bookmark shortcut slot 7"
+    },
+    "trigger-shortcut-8": {
+      "description": "Bookmark shortcut slot 8"
+    },
+    "trigger-shortcut-9": {
+      "description": "Bookmark shortcut slot 9"
+    },
+    "trigger-shortcut-10": {
+      "description": "Bookmark shortcut slot 10"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

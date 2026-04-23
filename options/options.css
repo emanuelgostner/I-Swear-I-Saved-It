@@ -1,0 +1,206 @@
+/* ── Options Page Styles ── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 780px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 17px;
+  margin: 28px 0 12px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+a {
+  color: #4285f4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ── Table ── */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+  text-align: left;
+  padding: 10px 14px;
+}
+
+th {
+  background: #fafafa;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #777;
+}
+
+tr + tr td {
+  border-top: 1px solid #eee;
+}
+
+.muted {
+  color: #999;
+}
+
+/* ── Buttons ── */
+
+.btn {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 13px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background 0.12s;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+}
+
+.btn-primary {
+  background: #4285f4;
+  color: #fff;
+  border-color: #4285f4;
+}
+
+.btn-primary:hover {
+  background: #3367d6;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.btn-danger {
+  color: #d93025;
+  border-color: #d93025;
+}
+
+.btn-danger:hover {
+  background: #fce8e6;
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+/* ── Assign form ── */
+
+.assign-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-top: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.assign-form label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.assign-form select {
+  display: block;
+  margin-top: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+}
+
+.bookmark-tree {
+  margin-top: 6px;
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fafafa;
+}
+
+.bookmark-tree details {
+  margin-left: 16px;
+}
+
+.bookmark-tree summary {
+  cursor: default;
+  padding: 3px 6px;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.bookmark-tree .tree-leaf {
+  margin-left: 16px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bookmark-tree .selectable {
+  cursor: pointer;
+}
+
+.bookmark-tree .selectable:hover {
+  background: #e8f0fe;
+}
+
+.btn-tree-select {
+  margin-left: 8px;
+  vertical-align: middle;
+  font-size: 11px;
+  padding: 2px 8px;
+}
+
+.selected-info {
+  padding: 10px 14px;
+  background: #e8f0fe;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.btn-row {
+  margin-top: 8px;
+}
