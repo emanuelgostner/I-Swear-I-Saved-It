@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if dependencies are added later)
+node_modules/
+
+# Build / package output
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
+
+# GSD planning
+.planning/
+
+# GitHub / GSD config
+.github/
