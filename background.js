@@ -188,6 +188,12 @@ function showFolderOverlay(items) {
   const old = document.getElementById('__bm_overlay');
   if (old) old.remove();
 
+  // Blur whatever element currently has focus so keys we handle (arrows,
+  // enter, escape) don't also get delivered to a focused page field.
+  if (document.activeElement && typeof document.activeElement.blur === 'function') {
+    document.activeElement.blur();
+  }
+
   const overlay = document.createElement('div');
   overlay.id = '__bm_overlay';
   overlay.className = 'bm-overlay';
@@ -373,6 +379,13 @@ function showSearchOverlay(bookmarks) {
   const old = document.getElementById('__bm_overlay');
   if (old) old.remove();
 
+  // Blur whatever element currently has focus on the page (e.g. a login
+  // field with WebAuthn/passkey autofill) so keystrokes can't leak into it
+  // during the brief window before our own input steals focus.
+  if (document.activeElement && typeof document.activeElement.blur === 'function') {
+    document.activeElement.blur();
+  }
+
   let selectedIndex = 0;
   let results = [];
 
@@ -545,6 +558,9 @@ function showSearchOverlay(bookmarks) {
   overlay.appendChild(card);
   document.body.appendChild(overlay);
 
+  // Focus synchronously so no keystroke can slip through to the page.
+  input.focus();
+  // Fallback in case something on the page steals focus back during layout.
   requestAnimationFrame(() => input.focus());
 }
 
